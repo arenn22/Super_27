@@ -46,6 +46,12 @@ public class MySinglyLinkedList {
 			head = n;
 			return;
 		}
+
+		Node cur = head;
+		for (int i = 0; i < pos - 1; i++) {
+			if (cur == null) {
+				return;
+				
 	}
 
 	/*
